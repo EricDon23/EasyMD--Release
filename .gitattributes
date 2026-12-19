@@ -1,0 +1,6 @@
+# 二进制发包：exe 不做换行转换，data/scripts 是纯文本
+*.exe binary
+*.dll binary
+*.tbl text eol=lf
+*.lua text eol=lf
+*.md text eol=lf
